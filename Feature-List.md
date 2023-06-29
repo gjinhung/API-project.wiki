@@ -1,5 +1,5 @@
 Session
 
-Spots - Required 1st feature with full CRUD.
+[Spots](https://github.com/gjinhung/API-project/wiki/Spots)
 
 Reviews (reviews belong to a spot) - Required 2nd feature with Create, Read, and Delete.
