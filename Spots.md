@@ -1,4 +1,6 @@
-**Get All Spots**
+**Get All Spots** 
+
+Route: "/"
 
 As an unregistered user - 
 * See all Spots w/ Preview Image, City, State, Cost, Rating
@@ -9,6 +11,9 @@ As a registered user -
 
 ***
 **Get Spot by ID**
+
+Route: "/spots/:spotId
+
 As an unregistered user - 
 * See spot with Name, City, State, Host, Reviews w/ first name, date, review
 * Reserve Box - redirects to Log In Page
@@ -22,6 +27,9 @@ As an registered user -
 ***
 **Create a Spot**
 
+Route: /spots/new
+Method: POST
+
 * Accessed next to user drop down
 
 As an unregistered user - 
@@ -33,6 +41,10 @@ As a registered user -
  - Invalid Data: Shows errors
 
 **Edit a Spot**
+
+Route: /spots/:spotId
+Method: PUT
+
 As an unregistered user - 
 * hidden
 
@@ -44,6 +56,10 @@ As a registered user -
 * Redirects to Page/:pageId after submission
 
 **Delete a Spot**
+
+Route: /spots/:spotId
+Method: DELETE
+
 *Accessed through manage spots
 *Delete button next to update
 *Confirmation Pop Up Page
